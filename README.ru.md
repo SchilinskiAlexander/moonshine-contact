@@ -4,6 +4,8 @@
 
 Контактная форма с защитой от спама, отправкой по e-mail и просмотром запросов в админ-панели для [MoonShine](https://getmoonshine.app) v5 (Laravel 13).
 
+![moonshine-contact: Снимок экрана 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-contact/main/docs/images/contact.png)
+
 ## Возможности
 
 - Форма по адресу `/kontakt`: имя, e-mail, тема, номер заказа (необязательно), сообщение, согласие на обработку данных.

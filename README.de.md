@@ -4,6 +4,8 @@
 
 Kontaktformular mit Spamschutz, Mailversand und Einsendungen im Admin für [MoonShine](https://getmoonshine.app) v5 (Laravel 13).
 
+![moonshine-contact: Bildschirmfoto 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-contact/main/docs/images/contact.png)
+
 ## Funktionen
 
 - Formular unter `/kontakt`: Name, E-Mail, Betreff, Bestellnummer (optional), Nachricht, Datenschutz-Einwilligung.
